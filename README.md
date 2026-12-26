@@ -18,7 +18,7 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 <td width="50%" valign="top">
 <a href="https://github.com/engrarifse/ai-test-case-writer"><img src="pictures/project-ai-test-case-writer.png" width="100%" alt="Page for the person who approves: a closed window has three test cases. One has a warning, because the second look of the AI gives another result. The last requirement goes back to its author with two questions"></a>
 <h3><a href="https://github.com/engrarifse/ai-test-case-writer">AI test case writer</a></h3>
-An AI writes test cases from requirements, rules look for gaps, and a person approves each case. It runs with a free language model on your own computer, so the requirements never leave it.<br><br>
+AI writes test cases from requirements, rules find the gaps, and a person approves them. Measured with local LLMs and planted bugs.<br><br>
 <a href="https://github.com/engrarifse/ai-test-case-writer/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-test-case-writer/actions/workflows/tests.yml/badge.svg" alt="Test run of AI test case writer"></a>
 </td>
 <td width="50%" valign="top">
@@ -32,11 +32,11 @@ Deep learning predicts the remaining life of engines, and an AI agent explains i
 
 | Project | What it does | Tests |
 |---|---|---|
-| [Camera health monitor](https://github.com/engrarifse/camera-health-monitor) | A camera in a car must notice when it cannot see well. This project trains a small neural network with real road pictures. It finds dirt, water drops, blur, sensor stripes and a tilted camera, and shows where the view is covered. | <a href="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of Camera health monitor"></a> |
+| [Camera health monitor](https://github.com/engrarifse/camera-health-monitor) | A small neural network finds dirt, water, blur and a tilted camera in road pictures. PyTorch, ONNX, tests against requirements. | <a href="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of Camera health monitor"></a> |
 | [AI assistant test suite](https://github.com/engrarifse/ai-assistant-test-suite) | Automated tests for an AI assistant: accuracy, hallucinations, safety and prompt injection. Python, pytest, Playwright, DeepEval. | <a href="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml/badge.svg" alt="Test run of AI assistant test suite"></a> |
-| [AI inbox automation](https://github.com/engrarifse/ai-inbox-automation) | n8n ai-automation python fastapi llm email-automation human-in-the-loop ollama | <a href="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml/badge.svg" alt="Test run of AI inbox automation"></a> |
+| [AI inbox automation](https://github.com/engrarifse/ai-inbox-automation) | Sorts customer e-mails with AI, answers simple ones and gives the rest to a person with a draft. n8n, Python, FastAPI, local LLM. | <a href="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml/badge.svg" alt="Test run of AI inbox automation"></a> |
 | [ADAS camera test bench](https://github.com/engrarifse/adas-camera-test-bench) | ADAS front camera test bench: traffic sign and traffic light recognition in simulated drives, tested against requirements. Python, PyTorch, ONNX, OpenSCENARIO, CAN. | <a href="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of ADAS camera test bench"></a> |
-| [Perception test suite](https://github.com/engrarifse/perception-test-suite) | Automated tests for an AI assistant: accuracy, hallucinations, safety and prompt injection. Python, pytest, Playwright, DeepEval. | no test run on GitHub |
+| [Perception test suite](https://github.com/engrarifse/perception-test-suite) | Tests for an AI model that finds pedestrians and vehicles in camera images: fixed requirements, image errors and repeatable results. Python, pytest, YOLOX. | no test run on GitHub |
 
 ### Test automation for machines
 
@@ -45,7 +45,7 @@ Deep learning predicts the remaining life of engines, and an AI agent explains i
 <td width="50%" valign="top">
 <a href="https://github.com/engrarifse/edrive-integration-bench"><img src="pictures/project-edrive-integration-bench.png" width="100%" alt="Torque, voltage and contactor when a high voltage plug opens: the torque is gone after 52 ms, the contactor opens after 68 ms, and the voltage is below 60 V after 534 ms"></a>
 <h3><a href="https://github.com/engrarifse/edrive-integration-bench">E-drive integration bench</a></h3>
-Integration tests for the high voltage drive of an electric car: switch on, drive, switch off safely, and use as little energy as possible. The car is virtual, the CAN messages are real bytes.<br><br>
+Integration tests for a virtual high voltage e-drive: CAN, safety states, WLTC range, Azure DevOps and Codebeamer.<br><br>
 <a href="https://github.com/engrarifse/edrive-integration-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/edrive-integration-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of E-drive integration bench"></a>
 </td>
 <td width="50%" valign="top">
