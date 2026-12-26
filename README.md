@@ -9,29 +9,30 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 
 ## Projects
 
-10 projects, 9 of them are tested on GitHub after each change. Each project has requirements, automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
+11 projects, 10 of them are tested on GitHub after each change. Each project has requirements, automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
 
 ### AI projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/engrarifse/ai-test-case-writer"><img src="pictures/project-ai-test-case-writer.png" width="100%" alt="Page for the person who approves: a closed window has three test cases. One has a warning, because the second look of the AI gives another result. The last requirement goes back to its author with two questions"></a>
+<h3><a href="https://github.com/engrarifse/ai-test-case-writer">AI test case writer</a></h3>
+An AI writes test cases from requirements, rules look for gaps, and a person approves each case. It runs with a free language model on your own computer, so the requirements never leave it.<br><br>
+<a href="https://github.com/engrarifse/ai-test-case-writer/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-test-case-writer/actions/workflows/tests.yml/badge.svg" alt="Test run of AI test case writer"></a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/engrarifse/machine-health-agent"><img src="pictures/project-machine-health-agent.png" width="100%" alt="The life of one engine: the prediction follows the truth, and the network for unusual engines gives an alarm long before the end"></a>
 <h3><a href="https://github.com/engrarifse/machine-health-agent">Machine health agent</a></h3>
 Deep learning predicts the remaining life of engines, and an AI agent explains it with tools, handbook search and safety checks. PyTorch, ONNX, FastAPI, MCP.<br><br>
 <a href="https://github.com/engrarifse/machine-health-agent/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/machine-health-agent/actions/workflows/tests.yml/badge.svg" alt="Test run of Machine health agent"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/engrarifse/camera-health-monitor"><img src="pictures/project-camera-health-monitor.jpg" width="100%" alt="Six road pictures with drawn faults and the answers of the network"></a>
-<h3><a href="https://github.com/engrarifse/camera-health-monitor">Camera health monitor</a></h3>
-A camera in a car must notice when it cannot see well. This project trains a small neural network with real road pictures. It finds dirt, water drops, blur, sensor stripes and a tilted camera, and shows where the view is covered.<br><br>
-<a href="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of Camera health monitor"></a>
 </td>
 </tr>
 </table>
 
 | Project | What it does | Tests |
 |---|---|---|
+| [Camera health monitor](https://github.com/engrarifse/camera-health-monitor) | A camera in a car must notice when it cannot see well. This project trains a small neural network with real road pictures. It finds dirt, water drops, blur, sensor stripes and a tilted camera, and shows where the view is covered. | <a href="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of Camera health monitor"></a> |
 | [AI assistant test suite](https://github.com/engrarifse/ai-assistant-test-suite) | Automated tests for an AI assistant: accuracy, hallucinations, safety and prompt injection. Python, pytest, Playwright, DeepEval. | <a href="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml/badge.svg" alt="Test run of AI assistant test suite"></a> |
 | [AI inbox automation](https://github.com/engrarifse/ai-inbox-automation) | n8n ai-automation python fastapi llm email-automation human-in-the-loop ollama | <a href="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml/badge.svg" alt="Test run of AI inbox automation"></a> |
 | [ADAS camera test bench](https://github.com/engrarifse/adas-camera-test-bench) | ADAS front camera test bench: traffic sign and traffic light recognition in simulated drives, tested against requirements. Python, PyTorch, ONNX, OpenSCENARIO, CAN. | <a href="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of ADAS camera test bench"></a> |
@@ -70,9 +71,9 @@ The number says in how many projects I use the tool.
 | | |
 |---|---|
 | **AI and data** | <img src="https://img.shields.io/badge/NumPy-7-013243?logo=numpy&amp;logoColor=white" alt="NumPy: 7"> <img src="https://img.shields.io/badge/ONNX-4-005CED?logo=onnx&amp;logoColor=white" alt="ONNX: 4"> <img src="https://img.shields.io/badge/OpenCV-3-5C3EE8?logo=opencv&amp;logoColor=white" alt="OpenCV: 3"> <img src="https://img.shields.io/badge/PyTorch-3-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch: 3"> <img src="https://img.shields.io/badge/MCP-1-444444" alt="MCP: 1"> <img src="https://img.shields.io/badge/MLflow-1-0194E2?logo=mlflow&amp;logoColor=white" alt="MLflow: 1"> <img src="https://img.shields.io/badge/scikit--learn-1-C96A00?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn: 1"> <img src="https://img.shields.io/badge/SciPy-1-0B5394?logo=scipy&amp;logoColor=white" alt="SciPy: 1"> |
-| **Testing** | <img src="https://img.shields.io/badge/pytest-10-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 10"> <img src="https://img.shields.io/badge/Hypothesis-4-5B4B8A" alt="Hypothesis: 4"> <img src="https://img.shields.io/badge/Playwright-2-2EAD33" alt="Playwright: 2"> <img src="https://img.shields.io/badge/DeepEval-1-6B3FA0" alt="DeepEval: 1"> <img src="https://img.shields.io/badge/Locust-1-2C7A4B" alt="Locust: 1"> <img src="https://img.shields.io/badge/Robot%20Framework-1-000000?logo=robotframework&amp;logoColor=white" alt="Robot Framework: 1"> |
+| **Testing** | <img src="https://img.shields.io/badge/pytest-11-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 11"> <img src="https://img.shields.io/badge/Hypothesis-5-5B4B8A" alt="Hypothesis: 5"> <img src="https://img.shields.io/badge/Playwright-2-2EAD33" alt="Playwright: 2"> <img src="https://img.shields.io/badge/DeepEval-1-6B3FA0" alt="DeepEval: 1"> <img src="https://img.shields.io/badge/Locust-1-2C7A4B" alt="Locust: 1"> <img src="https://img.shields.io/badge/Robot%20Framework-1-000000?logo=robotframework&amp;logoColor=white" alt="Robot Framework: 1"> |
 | **Machines** | <img src="https://img.shields.io/badge/CAN%20bus-3-1F5F8B" alt="CAN bus: 3"> <img src="https://img.shields.io/badge/DBC%20files-2-1F5F8B" alt="DBC files: 2"> <img src="https://img.shields.io/badge/SCPI%20instruments-1-1F5F8B" alt="SCPI instruments: 1"> <img src="https://img.shields.io/badge/Serial%20port-1-1F5F8B" alt="Serial port: 1"> <img src="https://img.shields.io/badge/SNMP-1-1F5F8B" alt="SNMP: 1"> <img src="https://img.shields.io/badge/SSH-1-1F5F8B" alt="SSH: 1"> <img src="https://img.shields.io/badge/UDS%20diagnostics-1-1F5F8B" alt="UDS diagnostics: 1"> |
-| **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-9-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 9"> <img src="https://img.shields.io/badge/Docker-3-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 3"> <img src="https://img.shields.io/badge/FastAPI-3-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 3"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
+| **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-10-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 10"> <img src="https://img.shields.io/badge/Docker-3-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 3"> <img src="https://img.shields.io/badge/FastAPI-3-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 3"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
 
 ## What I did in my jobs
 
