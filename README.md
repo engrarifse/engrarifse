@@ -9,7 +9,7 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 
 ## Projects
 
-11 projects, 10 of them are tested on GitHub after each change. Each project has requirements, automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
+12 projects, 11 of them are tested on GitHub after each change. Each project has automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
 
 ### AI projects
 
@@ -62,6 +62,19 @@ Nightly tests for the software of a long range car radar: signal generator with 
 | [CT image pipeline load test](https://github.com/engrarifse/ct-pipeline-load-test) | Load tests for the image nodes of a virtual CT scanner: throughput, latency, image quality, node breakdown, Jira and Confluence reports. | <a href="https://github.com/engrarifse/ct-pipeline-load-test/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ct-pipeline-load-test/actions/workflows/tests.yml/badge.svg" alt="Test run of CT image pipeline load test"></a> |
 | [Device update test bench](https://github.com/engrarifse/device-update-test-bench) | Tests firmware updates, power cuts and restarts of virtual devices with pytest, Robot Framework, SNMPv3 and SSH. | <a href="https://github.com/engrarifse/device-update-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/device-update-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of Device update test bench"></a> |
 
+### Master thesis
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/engrarifse/fso-network-optimizer"><img src="pictures/project-fso-network-optimizer.png" width="100%" alt="The same network without and with turbulence: 18 of 60 links are lost, and the traffic takes other ways"></a>
+<h3><a href="https://github.com/engrarifse/fso-network-optimizer">Free space optical network optimizer</a></h3>
+Routing and resource allocation for free space optical networks in air turbulence. Dual decomposition in Python, checked against a general solver. Master thesis topic.<br><br>
+<a href="https://github.com/engrarifse/fso-network-optimizer/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/fso-network-optimizer/actions/workflows/tests.yml/badge.svg" alt="Test run of Free space optical network optimizer"></a>
+</td>
+</tr>
+</table>
+
 The badge shows the last test run on GitHub.
 
 ## Tools in these projects
@@ -70,10 +83,10 @@ The number says in how many projects I use the tool.
 
 | | |
 |---|---|
-| **AI and data** | <img src="https://img.shields.io/badge/NumPy-7-013243?logo=numpy&amp;logoColor=white" alt="NumPy: 7"> <img src="https://img.shields.io/badge/ONNX-4-005CED?logo=onnx&amp;logoColor=white" alt="ONNX: 4"> <img src="https://img.shields.io/badge/OpenCV-3-5C3EE8?logo=opencv&amp;logoColor=white" alt="OpenCV: 3"> <img src="https://img.shields.io/badge/PyTorch-3-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch: 3"> <img src="https://img.shields.io/badge/MCP-1-444444" alt="MCP: 1"> <img src="https://img.shields.io/badge/MLflow-1-0194E2?logo=mlflow&amp;logoColor=white" alt="MLflow: 1"> <img src="https://img.shields.io/badge/scikit--learn-1-C96A00?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn: 1"> <img src="https://img.shields.io/badge/SciPy-1-0B5394?logo=scipy&amp;logoColor=white" alt="SciPy: 1"> |
-| **Testing** | <img src="https://img.shields.io/badge/pytest-11-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 11"> <img src="https://img.shields.io/badge/Hypothesis-5-5B4B8A" alt="Hypothesis: 5"> <img src="https://img.shields.io/badge/Playwright-2-2EAD33" alt="Playwright: 2"> <img src="https://img.shields.io/badge/DeepEval-1-6B3FA0" alt="DeepEval: 1"> <img src="https://img.shields.io/badge/Locust-1-2C7A4B" alt="Locust: 1"> <img src="https://img.shields.io/badge/Robot%20Framework-1-000000?logo=robotframework&amp;logoColor=white" alt="Robot Framework: 1"> |
+| **AI and data** | <img src="https://img.shields.io/badge/NumPy-8-013243?logo=numpy&amp;logoColor=white" alt="NumPy: 8"> <img src="https://img.shields.io/badge/ONNX-4-005CED?logo=onnx&amp;logoColor=white" alt="ONNX: 4"> <img src="https://img.shields.io/badge/OpenCV-3-5C3EE8?logo=opencv&amp;logoColor=white" alt="OpenCV: 3"> <img src="https://img.shields.io/badge/PyTorch-3-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch: 3"> <img src="https://img.shields.io/badge/SciPy-2-0B5394?logo=scipy&amp;logoColor=white" alt="SciPy: 2"> <img src="https://img.shields.io/badge/CVXPY-1-3A6B35" alt="CVXPY: 1"> <img src="https://img.shields.io/badge/MATLAB-1-B5540F" alt="MATLAB: 1"> <img src="https://img.shields.io/badge/MCP-1-444444" alt="MCP: 1"> <img src="https://img.shields.io/badge/MLflow-1-0194E2?logo=mlflow&amp;logoColor=white" alt="MLflow: 1"> <img src="https://img.shields.io/badge/scikit--learn-1-C96A00?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn: 1"> |
+| **Testing** | <img src="https://img.shields.io/badge/pytest-12-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 12"> <img src="https://img.shields.io/badge/Hypothesis-6-5B4B8A" alt="Hypothesis: 6"> <img src="https://img.shields.io/badge/Playwright-2-2EAD33" alt="Playwright: 2"> <img src="https://img.shields.io/badge/DeepEval-1-6B3FA0" alt="DeepEval: 1"> <img src="https://img.shields.io/badge/Locust-1-2C7A4B" alt="Locust: 1"> <img src="https://img.shields.io/badge/Robot%20Framework-1-000000?logo=robotframework&amp;logoColor=white" alt="Robot Framework: 1"> |
 | **Machines** | <img src="https://img.shields.io/badge/CAN%20bus-3-1F5F8B" alt="CAN bus: 3"> <img src="https://img.shields.io/badge/DBC%20files-2-1F5F8B" alt="DBC files: 2"> <img src="https://img.shields.io/badge/SCPI%20instruments-1-1F5F8B" alt="SCPI instruments: 1"> <img src="https://img.shields.io/badge/Serial%20port-1-1F5F8B" alt="Serial port: 1"> <img src="https://img.shields.io/badge/SNMP-1-1F5F8B" alt="SNMP: 1"> <img src="https://img.shields.io/badge/SSH-1-1F5F8B" alt="SSH: 1"> <img src="https://img.shields.io/badge/UDS%20diagnostics-1-1F5F8B" alt="UDS diagnostics: 1"> |
-| **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-10-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 10"> <img src="https://img.shields.io/badge/Docker-3-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 3"> <img src="https://img.shields.io/badge/FastAPI-3-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 3"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
+| **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-11-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 11"> <img src="https://img.shields.io/badge/Docker-3-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 3"> <img src="https://img.shields.io/badge/FastAPI-3-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 3"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
 
 ## What I did in my jobs
 

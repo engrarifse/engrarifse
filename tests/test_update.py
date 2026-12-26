@@ -28,7 +28,7 @@ class Profile(unittest.TestCase):
     def setUp(self):
         self.folder = tempfile.TemporaryDirectory()
         self.root = Path(self.folder.name)
-        (self.root / "profile.toml").write_text('user = "me"\nai = ["old"]\nmachines = ["two"]\nsince = 2026-01-02\nhide = ["secret"]\nlinkedin = ""\nemail = ""\n', encoding="utf-8")
+        (self.root / "profile.toml").write_text('user = "me"\nai = ["old"]\nmachines = ["two"]\nthesis = []\nsince = 2026-01-02\nhide = ["secret"]\nlinkedin = ""\nemail = ""\n', encoding="utf-8")
         (self.root / "template.md").write_text("{{count}}\n{{ai}}\n=====\n{{machines}}\n{{tools}}\n{{contact}}", encoding="utf-8")
 
     def tearDown(self):
@@ -49,10 +49,11 @@ class Profile(unittest.TestCase):
         self.assertIn('alt="pytest: 2"', text)
 
     def test_new_ai_project_goes_to_the_top(self):
-        settings = {"ai": ["a"], "machines": ["m"]}
-        projects = [{"name": n, "title": t, "text": "", "tools": tools} for n, t, tools in (("m", "M", set()), ("a", "A", set()), ("x", "AI helper", set()), ("y", "Bench", set()), ("z", "Net", {"PyTorch"}))]
-        first, second = u.sort(projects, settings)
+        settings = {"ai": ["a"], "machines": ["m"], "thesis": ["t"]}
+        projects = [{"name": n, "title": t, "text": "", "tools": tools} for n, t, tools in (("m", "M", set()), ("a", "A", set()), ("x", "AI helper", set()), ("y", "Bench", set()), ("z", "Net", {"PyTorch"}), ("t", "Thesis", set()))]
+        first, second, thesis = u.sort(projects, settings)
         self.assertEqual(([p["name"] for p in first], [p["name"] for p in second]), (["x", "z", "a"], ["y", "m"]))
+        self.assertEqual([p["name"] for p in thesis], ["t"])
 
     def test_old_repository_is_only_there_if_it_is_in_a_list(self):
         file = self.root / "profile.toml"
@@ -71,6 +72,9 @@ class Profile(unittest.TestCase):
             return github(url)
         u.main(self.root, get)
         self.assertIn("2 projects", self.text())
+
+    def test_tools_are_found_by_file_name(self):
+        self.assertEqual(u.tools_of(["matlab/a.m", "Dockerfile", "b.md"], set()), {"MATLAB", "Docker"})
 
     def test_each_card_has_its_own_picture(self):
         u.main(self.root, github)

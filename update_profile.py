@@ -12,6 +12,7 @@ import tomllib
 import urllib.error
 import urllib.parse
 import urllib.request
+from fnmatch import fnmatch
 from functools import partial
 from pathlib import Path
 
@@ -22,7 +23,7 @@ PICTURES = (".png", ".jpg", ".jpeg", ".svg", ".webp", ".gif")
 # name on the page: (what to look for in requirements.txt or in the file names, colour, logo)
 TOOLS = {
     "AI and data": {"PyTorch": ("torch", "EE4C2C", "pytorch"), "ONNX": ("onnxruntime", "005CED", "onnx"), "OpenCV": ("opencv-python opencv-python-headless", "5C3EE8", "opencv"), "scikit-learn": ("scikit-learn", "C96A00", "scikitlearn"),
-                    "MLflow": ("mlflow", "0194E2", "mlflow"), "MCP": ("mcp", "444444", ""), "NumPy": ("numpy", "013243", "numpy"), "SciPy": ("scipy", "0B5394", "scipy")},
+                    "MLflow": ("mlflow", "0194E2", "mlflow"), "MCP": ("mcp", "444444", ""), "NumPy": ("numpy", "013243", "numpy"), "SciPy": ("scipy", "0B5394", "scipy"), "CVXPY": ("cvxpy", "3A6B35", ""), "MATLAB": ("file:*.m", "B5540F", "")},
     "Testing": {"pytest": ("pytest", "0A9EDC", "pytest"), "Hypothesis": ("hypothesis", "5B4B8A", ""), "Robot Framework": ("robotframework", "000000", "robotframework"), "Playwright": ("playwright", "2EAD33", ""),
                 "Locust": ("locust", "2C7A4B", ""), "DeepEval": ("deepeval", "6B3FA0", "")},
     "Machines": {"CAN bus": ("python-can", "1F5F8B", ""), "DBC files": ("cantools", "1F5F8B", ""), "UDS diagnostics": ("udsoncan", "1F5F8B", ""), "SCPI instruments": ("pyvisa", "1F5F8B", ""), "SNMP": ("pysnmp", "1F5F8B", ""),
@@ -93,7 +94,7 @@ def tools_of(files, needs):
         for name, (mark, _, _) in group.items():
             if mark.startswith("file:"):
                 mark = mark[5:]
-                if any(f.startswith(mark) if mark.endswith("/") else Path(f).name == mark for f in files):
+                if any(f.startswith(mark) if mark.endswith("/") else fnmatch(Path(f).name, mark) for f in files):
                     found.add(name)
             elif needs & set(mark.split()):
                 found.add(name)
@@ -117,7 +118,7 @@ def read_repositories(settings, get=fetch):
         name = repo["name"]
         if repo["fork"] or repo["archived"] or repo["private"] or name.lower() == user.lower() or name in settings["hide"]:
             continue
-        if name not in settings["ai"] + settings["machines"] and repo["created_at"][:10] < str(settings["since"]):
+        if name not in settings["ai"] + settings["machines"] + settings["thesis"] and repo["created_at"][:10] < str(settings["since"]):
             continue
         branch = urllib.parse.quote(repo["default_branch"])
         try:
@@ -153,12 +154,12 @@ def is_ai(project):
 
 
 def sort(projects, settings):
-    """(AI projects, other projects). New ones come first, then the order of the lists in profile.toml."""
-    known = settings["ai"] + settings["machines"]
+    """(AI projects, other projects, thesis). New ones come first, then the order of the lists in profile.toml."""
+    known = settings["ai"] + settings["machines"] + settings["thesis"]
     new = [p for p in projects if p["name"] not in known]
     by_name = {p["name"]: p for p in projects}
     listed = lambda names: [by_name[n] for n in names if n in by_name]      # noqa: E731
-    return [p for p in new if is_ai(p)] + listed(settings["ai"]), [p for p in new if not is_ai(p)] + listed(settings["machines"])
+    return [p for p in new if is_ai(p)] + listed(settings["ai"]), [p for p in new if not is_ai(p)] + listed(settings["machines"]), listed(settings["thesis"])
 
 
 def section(projects, folder):
@@ -211,11 +212,11 @@ def contact(settings):
 
 
 def page(template, settings, projects, folder):
-    first, second = sort(projects, settings)
+    first, second, thesis = sort(projects, settings)
     running = sum(bool(p["workflow"]) for p in projects)
-    parts = {"contact": contact(settings), "count": f"{len(projects)} projects, {running} of them are tested on GitHub after each change.", "ai": section(first, folder), "machines": section(second, folder), "tools": tools_html(projects)}
+    parts = {"contact": contact(settings), "count": f"{len(projects)} projects, {running} of them are tested on GitHub after each change.", "ai": section(first, folder), "machines": section(second, folder), "thesis": section(thesis, folder), "tools": tools_html(projects)}
     for old in folder.glob("project-*"):
-        if f"pictures/{old.name}" not in parts["ai"] + parts["machines"]:
+        if f"pictures/{old.name}" not in parts["ai"] + parts["machines"] + parts["thesis"]:
             old.unlink()
     text = re.sub(r"\{\{(\w+)\}\}", lambda m: parts[m[1]], template)
     return re.sub(r"\n{3,}", "\n\n", text)

@@ -9,7 +9,7 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 
 ## Projects
 
-{{count}} Each project has requirements, automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
+{{count}} Each project has automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
 
 ### AI projects
 
@@ -18,6 +18,10 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 ### Test automation for machines
 
 {{machines}}
+
+### Master thesis
+
+{{thesis}}
 
 The badge shows the last test run on GitHub.
 

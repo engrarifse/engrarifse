@@ -5,6 +5,7 @@ user = "engrarifse"
 # A new repository that is not in a list appears by itself: with AI tools at the top of the AI part, others at the top of the second part.
 ai = ["machine-health-agent", "camera-health-monitor", "ai-assistant-test-suite", "ai-inbox-automation", "adas-camera-test-bench", "perception-test-suite"]
 machines = ["edrive-integration-bench", "radar-test-pipeline", "ct-pipeline-load-test", "device-update-test-bench"]
+thesis = ["fso-network-optimizer"]
 
 # Repositories from before this day are only on the page if they are in a list.
 since = 2026-12-01
