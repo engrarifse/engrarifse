@@ -18,7 +18,7 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 <td width="50%" valign="top">
 <a href="https://github.com/engrarifse/machine-health-agent"><img src="pictures/project-machine-health-agent.png" width="100%" alt="The life of one engine: the prediction follows the truth, and the network for unusual engines gives an alarm long before the end"></a>
 <h3><a href="https://github.com/engrarifse/machine-health-agent">Machine health agent</a></h3>
-Deep learning predicts how many flights an aircraft engine can still make. An AI agent then answers questions about the fleet: it asks the networks, reads the maintenance handbook, prepares work orders and has every answer checked before a person sees it.<br><br>
+Deep learning predicts the remaining life of engines, and an AI agent explains it with tools, handbook search and safety checks. PyTorch, ONNX, FastAPI, MCP.<br><br>
 <a href="https://github.com/engrarifse/machine-health-agent/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/machine-health-agent/actions/workflows/tests.yml/badge.svg" alt="Test run of Machine health agent"></a>
 </td>
 <td width="50%" valign="top">
@@ -32,10 +32,10 @@ A camera in a car must notice when it cannot see well. This project trains a sma
 
 | Project | What it does | Tests |
 |---|---|---|
-| [AI assistant test suite](https://github.com/engrarifse/ai-assistant-test-suite) | Automated tests for an AI assistant that answers questions from a product manual. The tests measure if the answers are right, if the assistant invents facts, if it can be tricked, and if a model is good enough for release. | <a href="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml/badge.svg" alt="Test run of AI assistant test suite"></a> |
-| [AI inbox automation](https://github.com/engrarifse/ai-inbox-automation) | Sorts customer e-mails with AI, answers the simple ones, and gives everything else to a person with a finished draft. Built with n8n, Python, FastAPI and a language model that can run on your own computer. English and German. | <a href="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml/badge.svg" alt="Test run of AI inbox automation"></a> |
-| [ADAS camera test bench](https://github.com/engrarifse/adas-camera-test-bench) | Tests a front camera function that recognises traffic signs and traffic lights. A simulated car drives through a scenario, the camera image goes to a detector, and the output is checked against requirements. Everything runs on a normal computer. | <a href="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of ADAS camera test bench"></a> |
-| [Perception test suite](https://github.com/engrarifse/perception-test-suite) | Automated tests for a camera object detector that finds pedestrians and vehicles. The detector is a public pretrained model (YOLOX-tiny). This project is about testing it. | no test run on GitHub |
+| [AI assistant test suite](https://github.com/engrarifse/ai-assistant-test-suite) | Automated tests for an AI assistant: accuracy, hallucinations, safety and prompt injection. Python, pytest, Playwright, DeepEval. | <a href="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-assistant-test-suite/actions/workflows/tests.yml/badge.svg" alt="Test run of AI assistant test suite"></a> |
+| [AI inbox automation](https://github.com/engrarifse/ai-inbox-automation) | n8n ai-automation python fastapi llm email-automation human-in-the-loop ollama | <a href="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-inbox-automation/actions/workflows/tests.yml/badge.svg" alt="Test run of AI inbox automation"></a> |
+| [ADAS camera test bench](https://github.com/engrarifse/adas-camera-test-bench) | ADAS front camera test bench: traffic sign and traffic light recognition in simulated drives, tested against requirements. Python, PyTorch, ONNX, OpenSCENARIO, CAN. | <a href="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/adas-camera-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of ADAS camera test bench"></a> |
+| [Perception test suite](https://github.com/engrarifse/perception-test-suite) | Automated tests for an AI assistant: accuracy, hallucinations, safety and prompt injection. Python, pytest, Playwright, DeepEval. | no test run on GitHub |
 
 ### Test automation for machines
 
@@ -50,7 +50,7 @@ Integration tests for the high voltage drive of an electric car: switch on, driv
 <td width="50%" valign="top">
 <a href="https://github.com/engrarifse/radar-test-pipeline"><img src="pictures/project-radar-test-pipeline.svg" width="100%" alt="Distance error over 14 nights: it doubles in night 6, but stays below the limit until night 12"></a>
 <h3><a href="https://github.com/engrarifse/radar-test-pipeline">Radar test pipeline</a></h3>
-Tests the software of a long range car radar every night. A signal generator plays echoes, the radar measures them, and a pipeline compares every value with the requirements and with the nights before. So it also finds small mistakes that no single test sees.<br><br>
+Nightly tests for the software of a long range car radar: signal generator with SCPI, regression tests, YAML jobs, Jenkins pipeline and a search for slow changes.<br><br>
 <a href="https://github.com/engrarifse/radar-test-pipeline/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/radar-test-pipeline/actions/workflows/tests.yml/badge.svg" alt="Test run of Radar test pipeline"></a>
 </td>
 </tr>
@@ -58,8 +58,8 @@ Tests the software of a long range car radar every night. A signal generator pla
 
 | Project | What it does | Tests |
 |---|---|---|
-| [CT image pipeline load test](https://github.com/engrarifse/ct-pipeline-load-test) | A virtual CT scanner takes images of a virtual body from head to feet. Three computer nodes receive the images, check their quality and store the good ones, 1200 images in one second for each node. | <a href="https://github.com/engrarifse/ct-pipeline-load-test/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ct-pipeline-load-test/actions/workflows/tests.yml/badge.svg" alt="Test run of CT image pipeline load test"></a> |
-| [Device update test bench](https://github.com/engrarifse/device-update-test-bench) | Tests firmware updates and restarts of devices in a small network. The bench sends new firmware, cuts the power in the middle, restarts devices many times and checks if they always come back. | <a href="https://github.com/engrarifse/device-update-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/device-update-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of Device update test bench"></a> |
+| [CT image pipeline load test](https://github.com/engrarifse/ct-pipeline-load-test) | Load tests for the image nodes of a virtual CT scanner: throughput, latency, image quality, node breakdown, Jira and Confluence reports. | <a href="https://github.com/engrarifse/ct-pipeline-load-test/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ct-pipeline-load-test/actions/workflows/tests.yml/badge.svg" alt="Test run of CT image pipeline load test"></a> |
+| [Device update test bench](https://github.com/engrarifse/device-update-test-bench) | Tests firmware updates, power cuts and restarts of virtual devices with pytest, Robot Framework, SNMPv3 and SSH. | <a href="https://github.com/engrarifse/device-update-test-bench/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/device-update-test-bench/actions/workflows/tests.yml/badge.svg" alt="Test run of Device update test bench"></a> |
 
 The badge shows the last test run on GitHub.
 
