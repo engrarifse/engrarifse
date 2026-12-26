@@ -3,7 +3,7 @@
   <img src="pictures/header-light.svg" width="100%" alt="Md Arifur Rahman, AI Test and Automation Engineer in Erlangen, Germany">
 </picture>
 
-I test software for machines: cars, radar, medical scanners and electric drives. I have worked in test engineering for nearly eight years, and today I also build and test AI. I live in Erlangen, Germany.
+I test software for machines: cars, radar, medical scanners and electric drives. I started in test engineering in 2017, and today I also build and test AI. I live in Erlangen, Germany.
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/arifur-rahman-77154b201/), [E-mail](mailto:engr.rahmanarifur@gmail.com)
 
@@ -87,6 +87,17 @@ The number says in how many projects I use the tool.
 | **Testing** | <img src="https://img.shields.io/badge/pytest-12-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 12"> <img src="https://img.shields.io/badge/Hypothesis-6-5B4B8A" alt="Hypothesis: 6"> <img src="https://img.shields.io/badge/Playwright-2-2EAD33" alt="Playwright: 2"> <img src="https://img.shields.io/badge/DeepEval-1-6B3FA0" alt="DeepEval: 1"> <img src="https://img.shields.io/badge/Locust-1-2C7A4B" alt="Locust: 1"> <img src="https://img.shields.io/badge/Robot%20Framework-1-000000?logo=robotframework&amp;logoColor=white" alt="Robot Framework: 1"> |
 | **Machines** | <img src="https://img.shields.io/badge/CAN%20bus-3-1F5F8B" alt="CAN bus: 3"> <img src="https://img.shields.io/badge/DBC%20files-2-1F5F8B" alt="DBC files: 2"> <img src="https://img.shields.io/badge/SCPI%20instruments-1-1F5F8B" alt="SCPI instruments: 1"> <img src="https://img.shields.io/badge/Serial%20port-1-1F5F8B" alt="Serial port: 1"> <img src="https://img.shields.io/badge/SNMP-1-1F5F8B" alt="SNMP: 1"> <img src="https://img.shields.io/badge/SSH-1-1F5F8B" alt="SSH: 1"> <img src="https://img.shields.io/badge/UDS%20diagnostics-1-1F5F8B" alt="UDS diagnostics: 1"> |
 | **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-11-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 11"> <img src="https://img.shields.io/badge/Docker-3-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 3"> <img src="https://img.shields.io/badge/FastAPI-3-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 3"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
+
+## Publications
+
+- A. Kannan, K. G. Venkatesan, A. Stagkopoulou, S. Li, S. Krishnan, **A. Rahman**: A Novel Cloud Intrusion Detection System Using Feature Selection and Classification. International Journal of Intelligent Information Technologies 11(4), pages 1 to 15, 2015. [doi.org/10.4018/IJIIT.2015100101](https://doi.org/10.4018/IJIIT.2015100101)<br>
+  Machine learning finds attacks in cloud systems: a decision tree that works with 13 selected features instead of 29.
+- M. M. K. Nipun, S. Roy, A. Korishe, M. H. Maruf, **M. A. Rahman**: Ultra-low power Digital System Design using Sub-threshold logic styles. IEEE Symposium on Industrial Electronics and Applications (ISIEA), pages 109 to 113, 2011. [doi.org/10.1109/ISIEA.2011.6108678](https://doi.org/10.1109/ISIEA.2011.6108678)<br>
+  Digital circuits with a supply voltage down to 0.4 V, simulated in 45 nm and 65 nm technology.
+
+More: [Google Scholar](https://scholar.google.com/citations?user=g6gDsSMAAAAJ), [ORCID](https://orcid.org/0009-0001-1901-5208)
+
+**Research interests:** testing of AI systems, reliable perception in machines, fault detection in sensor data.
 
 ## What I did in my jobs
 
