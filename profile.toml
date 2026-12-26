@@ -11,7 +11,7 @@ thesis = ["fso-network-optimizer"]
 since = 2026-12-01
 
 # Public repositories that should not be on the page.
-https://engrarifse.github.io
+hide = ["engrarifse.github.io"]
 
 # Write the address between the quotes and the link appears. Empty means no link.
 linkedin = "https://www.linkedin.com/in/arifur-rahman-77154b201/"
