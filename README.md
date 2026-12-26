@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="pictures/header-dark.svg">
-  <img src="pictures/header-light.svg" width="100%" alt="Md Arifur Rahman, test automation and AI engineer in Erlangen, Germany">
+  <img src="pictures/header-light.svg" width="100%" alt="Md Arifur Rahman, AI Test and Automation Engineer in Erlangen, Germany">
 </picture>
 
 I test software for machines: cars, radar, medical scanners and electric drives. I have worked in test engineering for nearly eight years, and today I also build and test AI. I live in Erlangen, Germany.
