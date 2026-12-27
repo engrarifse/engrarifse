@@ -9,29 +9,31 @@ I test software for machines: cars, radar, medical scanners and electric drives.
 
 ## Projects
 
-14 projects, 13 of them are tested on GitHub after each change. Each project has automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
+16 projects, 15 of them are tested on GitHub after each change. Each project has automated tests and an honest list of its limits. I build them step by step with the help of AI tools.
 
 ### AI projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/engrarifse/ai-fleet-monitor"><img src="pictures/project-ai-fleet-monitor.png" width="100%" alt="The page with all AI systems of the demo company"></a>
-<h3><a href="https://github.com/engrarifse/ai-fleet-monitor">AI fleet monitor</a></h3>
-Checks all AI agents and AI models of a company and tells the manager in simple words when something is wrong. Python, MCP, FastAPI, statistics, Docker.<br><br>
-<a href="https://github.com/engrarifse/ai-fleet-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-fleet-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of AI fleet monitor"></a>
+<a href="https://github.com/engrarifse/build-ai-model-and-agent_advanced"><img src="pictures/project-build-ai-model-and-agent_advanced.png" width="100%" alt="The loop of an agent: question, language model, tool with guards, result, answer"></a>
+<h3><a href="https://github.com/engrarifse/build-ai-model-and-agent_advanced">How to build an AI model and an AI agent</a></h3>
+Professional guide: how to build, test, release and monitor an AI model and an AI agent. MLflow, Optuna, LangGraph, MCP, DeepEval, Docker.<br><br>
+<a href="https://github.com/engrarifse/build-ai-model-and-agent_advanced/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/build-ai-model-and-agent_advanced/actions/workflows/tests.yml/badge.svg" alt="Test run of How to build an AI model and an AI agent"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/engrarifse/ai-agent-release-gate"><img src="pictures/project-ai-agent-release-gate.png" width="100%" alt="The page of the staff with the proposal of the agent"></a>
-<h3><a href="https://github.com/engrarifse/ai-agent-release-gate">AI agent release gate</a></h3>
-Decides if an AI agent is good enough for release: checks its actions, its tool calls and repeated runs. Python, MCP, LangGraph, Playwright TypeScript.<br><br>
-<a href="https://github.com/engrarifse/ai-agent-release-gate/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-agent-release-gate/actions/workflows/tests.yml/badge.svg" alt="Test run of AI agent release gate"></a>
+<a href="https://github.com/engrarifse/build-ai-model-and-agent_beginner"><img src="pictures/project-build-ai-model-and-agent_beginner.png" width="100%" alt="The loop of an agent: question, language model, tool with guards, result, answer"></a>
+<h3><a href="https://github.com/engrarifse/build-ai-model-and-agent_beginner">How to build an AI model and an AI agent</a></h3>
+How to build, test and document an AI model and an AI agent from scratch. Two step by step guides in simple words with Python code.<br><br>
+<a href="https://github.com/engrarifse/build-ai-model-and-agent_beginner/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/build-ai-model-and-agent_beginner/actions/workflows/tests.yml/badge.svg" alt="Test run of How to build an AI model and an AI agent"></a>
 </td>
 </tr>
 </table>
 
 | Project | What it does | Tests |
 |---|---|---|
+| [AI fleet monitor](https://github.com/engrarifse/ai-fleet-monitor) | Checks all AI agents and AI models of a company and tells the manager in simple words when something is wrong. Python, MCP, FastAPI, statistics, Docker. | <a href="https://github.com/engrarifse/ai-fleet-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-fleet-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of AI fleet monitor"></a> |
+| [AI agent release gate](https://github.com/engrarifse/ai-agent-release-gate) | Decides if an AI agent is good enough for release: checks its actions, its tool calls and repeated runs. Python, MCP, LangGraph, Playwright TypeScript. | <a href="https://github.com/engrarifse/ai-agent-release-gate/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-agent-release-gate/actions/workflows/tests.yml/badge.svg" alt="Test run of AI agent release gate"></a> |
 | [AI test case writer](https://github.com/engrarifse/ai-test-case-writer) | AI writes test cases from requirements, rules find the gaps, and a person approves them. Measured with local LLMs and planted bugs. | <a href="https://github.com/engrarifse/ai-test-case-writer/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/ai-test-case-writer/actions/workflows/tests.yml/badge.svg" alt="Test run of AI test case writer"></a> |
 | [Machine health agent](https://github.com/engrarifse/machine-health-agent) | Deep learning predicts the remaining life of engines, and an AI agent explains it with tools, handbook search and safety checks. PyTorch, ONNX, FastAPI, MCP. | <a href="https://github.com/engrarifse/machine-health-agent/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/machine-health-agent/actions/workflows/tests.yml/badge.svg" alt="Test run of Machine health agent"></a> |
 | [Camera health monitor](https://github.com/engrarifse/camera-health-monitor) | A small neural network finds dirt, water, blur and a tilted camera in road pictures. PyTorch, ONNX, tests against requirements. | <a href="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml"><img src="https://github.com/engrarifse/camera-health-monitor/actions/workflows/tests.yml/badge.svg" alt="Test run of Camera health monitor"></a> |
@@ -88,7 +90,7 @@ The number says in how many projects I use the tool.
 | **AI and data** | <img src="https://img.shields.io/badge/NumPy-9-013243?logo=numpy&amp;logoColor=white" alt="NumPy: 9"> <img src="https://img.shields.io/badge/ONNX-4-005CED?logo=onnx&amp;logoColor=white" alt="ONNX: 4"> <img src="https://img.shields.io/badge/MCP-3-444444" alt="MCP: 3"> <img src="https://img.shields.io/badge/OpenCV-3-5C3EE8?logo=opencv&amp;logoColor=white" alt="OpenCV: 3"> <img src="https://img.shields.io/badge/PyTorch-3-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch: 3"> <img src="https://img.shields.io/badge/SciPy-2-0B5394?logo=scipy&amp;logoColor=white" alt="SciPy: 2"> <img src="https://img.shields.io/badge/CVXPY-1-3A6B35" alt="CVXPY: 1"> <img src="https://img.shields.io/badge/MATLAB-1-B5540F" alt="MATLAB: 1"> <img src="https://img.shields.io/badge/MLflow-1-0194E2?logo=mlflow&amp;logoColor=white" alt="MLflow: 1"> <img src="https://img.shields.io/badge/scikit--learn-1-C96A00?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn: 1"> |
 | **Testing** | <img src="https://img.shields.io/badge/pytest-14-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 14"> <img src="https://img.shields.io/badge/Hypothesis-8-5B4B8A" alt="Hypothesis: 8"> <img src="https://img.shields.io/badge/Playwright-2-2EAD33" alt="Playwright: 2"> <img src="https://img.shields.io/badge/DeepEval-1-6B3FA0" alt="DeepEval: 1"> <img src="https://img.shields.io/badge/Locust-1-2C7A4B" alt="Locust: 1"> <img src="https://img.shields.io/badge/Robot%20Framework-1-000000?logo=robotframework&amp;logoColor=white" alt="Robot Framework: 1"> |
 | **Machines** | <img src="https://img.shields.io/badge/CAN%20bus-3-1F5F8B" alt="CAN bus: 3"> <img src="https://img.shields.io/badge/DBC%20files-2-1F5F8B" alt="DBC files: 2"> <img src="https://img.shields.io/badge/SCPI%20instruments-1-1F5F8B" alt="SCPI instruments: 1"> <img src="https://img.shields.io/badge/Serial%20port-1-1F5F8B" alt="Serial port: 1"> <img src="https://img.shields.io/badge/SNMP-1-1F5F8B" alt="SNMP: 1"> <img src="https://img.shields.io/badge/SSH-1-1F5F8B" alt="SSH: 1"> <img src="https://img.shields.io/badge/UDS%20diagnostics-1-1F5F8B" alt="UDS diagnostics: 1"> |
-| **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-13-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 13"> <img src="https://img.shields.io/badge/FastAPI-5-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 5"> <img src="https://img.shields.io/badge/Docker-4-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 4"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
+| **Delivery** | <img src="https://img.shields.io/badge/GitHub%20Actions-15-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions: 15"> <img src="https://img.shields.io/badge/Docker-5-2496ED?logo=docker&amp;logoColor=white" alt="Docker: 5"> <img src="https://img.shields.io/badge/FastAPI-5-05857A?logo=fastapi&amp;logoColor=white" alt="FastAPI: 5"> <img src="https://img.shields.io/badge/Azure%20DevOps-2-0062AD" alt="Azure DevOps: 2"> <img src="https://img.shields.io/badge/Jenkins-2-B3382C?logo=jenkins&amp;logoColor=white" alt="Jenkins: 2"> |
 
 ## Publications
 
